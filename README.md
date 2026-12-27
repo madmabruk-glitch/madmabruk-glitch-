@@ -19,4 +19,3 @@ I'm also completing a diploma in occupational health and safety.
 
 ## Contact
 - Email: madmabruk@gmail.com
-- LinkedIn: [your link]
